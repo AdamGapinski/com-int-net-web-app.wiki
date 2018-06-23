@@ -8,3 +8,5 @@ Server backend part you can find here: [backend](https://github.com/AdamGapinski
 
 
 * [Setup](https://github.com/AdamGapinski/com-int-net-web-app/wiki/Setup)
+
+* [Heroku](https://github.com/AdamGapinski/com-int-net-web-app/wiki/Heroku)
