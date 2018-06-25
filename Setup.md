@@ -1,5 +1,5 @@
 1. Get dependencies using npm install
-2. Set your environment variables to match your server ones:
+2. Set your environment variables to match your server backend ones:
 
           Where server host is and on what port you can access it:
           for example:
