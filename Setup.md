@@ -1,11 +1,16 @@
 1. Get dependencies using npm install
-2. Copy config-template.json to config.json which is ignored by gitignore
-3. In your config.json you need to change below values to match server's application-local.properties:
+2. Set your environment variables to match your server ones:
 
-serverUrl= (server's host f.e. http://localhost:8080)
+          Where server host is and on what port you can access it:
+          for example:
+          set SERVER_ADDRESS_HIDDEN=http://localhost:8080
 
-id = (some unique random id M123fa4gGj5jaFG4g)
+          What is your client id (make sure it is long, unique and secure)
+          for example:
+          set ID_HIDDEN=M123fa4gGj5jaFG4g
 
-secret= (some unique random secret K4y436gadfgSGDFGadf)
+          What is your client secret (make sure it is long, unique and secure)
+          for example:
+          set SECRET_HIDDEN=MAasdfSDFAas56SDF12tj5jaFG4g
 
-4. Then in order to start client > npm run start
+3. Then in order to start client > npm run start
